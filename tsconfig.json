@@ -1,0 +1,64 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "ES2022"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".next-auth/types/**/*.ts",
+    ".next-build-test/types/**/*.ts",
+    ".next-final/types/**/*.ts",
+    ".next-mongo/types/**/*.ts",
+    ".next-mongo2/types/**/*.ts",
+    ".next-v2/types/**/*.ts",
+    ".next-v3/types/**/*.ts",
+    ".next-v4/types/**/*.ts",
+    ".next-verify/types/**/*.ts",
+    ".next/types/**/*.ts",
+    "next-env.d.ts",
+    ".next-v9/types/**/*.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next-auth/types/**/*.ts",
+    ".next-build-test/types/**/*.ts",
+    ".next-final/types/**/*.ts",
+    ".next-mongo/types/**/*.ts",
+    ".next-v2/types/**/*.ts",
+    ".next-v3/types/**/*.ts",
+    ".next-v4/types/**/*.ts",
+    ".next-verify/types/**/*.ts",
+    ".next/types/**/*.ts",
+    "next-env.d.ts",
+    ".next-mongo2/types/**/*.ts",
+    ".next-v9/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

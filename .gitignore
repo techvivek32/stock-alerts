@@ -1,0 +1,14 @@
+node_modules
+
+# Next build output, including the temporary distDirs used for isolated builds
+.next
+.next-*
+.env.local
+data/*.json
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.migrated
+data/*.csv
+next-env.d.ts
+*.tsbuildinfo

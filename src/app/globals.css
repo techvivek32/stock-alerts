@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #0a0d14;
+  --color-ink-900: #11151f;
+  --color-ink-850: #161b27;
+  --color-ink-800: #1c2231;
+  --color-ink-700: #2a3347;
+  --color-ink-500: #5c6882;
+  --color-ink-300: #9aa6bf;
+  --color-ink-100: #e3e8f2;
+
+  --color-bull-500: #22c55e;
+  --color-bull-400: #4ade80;
+  --color-bear-500: #ef4444;
+  --color-bear-400: #f87171;
+  --color-accent-500: #6366f1;
+  --color-accent-400: #818cf8;
+}
+
+html,
+body {
+  background-color: var(--color-ink-950);
+  color: var(--color-ink-100);
+}
+
+body {
+  font-family:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tabular figures keep prices from jittering as they tick. */
+.nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink-900);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-700);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-500);
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgb(99 102 241 / 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgb(99 102 241 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(99 102 241 / 0);
+  }
+}
+.ring-pulse {
+  animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) 3;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.slide-in {
+  animation: slide-in 0.25s ease-out;
+}
