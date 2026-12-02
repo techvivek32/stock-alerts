@@ -7,8 +7,8 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "check:groww": "node --env-file=.env.local scripts/check-groww.mjs",
-    "seed:admin": "node --env-file-if-exists=.env.local scripts/seed-admin.mjs"
+    "check:groww": "node --env-file-if-exists=.env.production --env-file-if-exists=.env.local scripts/check-groww.mjs",
+    "seed:admin": "node --env-file-if-exists=.env.production --env-file-if-exists=.env.local scripts/seed-admin.mjs"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
